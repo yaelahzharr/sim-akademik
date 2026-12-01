@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SimAkademik — Portal Simulator &amp; Ujian</title>
+<meta name="description" content="Portal terpadu simulator rak server, simulator jaringan, dan modul ujian akademik.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ LOGIN ============ -->
+<section id="view-login" class="login-wrap">
+  <aside class="login-side">
+    <div class="brand brand-light">
+      <span class="brand-mark">SA</span>
+      <span class="brand-name">SimAkademik</span>
+    </div>
+    <div class="login-side-body">
+      <h1>Portal Simulator<br>&amp; Ujian</h1>
+      <p>Satu pintu masuk untuk latihan praktik rak server, simulasi jaringan,
+         dan ujian akademik. Semua modul hanya dapat diakses oleh pengguna terdaftar.</p>
+      <ul class="login-points">
+        <li><strong>2 simulator</strong> — rak server &amp; jaringan, berjalan penuh di peramban</li>
+        <li><strong>Modul akademik</strong> — latihan dengan pembahasan dan ujian berbatas waktu</li>
+        <li><strong>Nilai kelulusan</strong> — ambang batas 75, hasil dan kunci tampil setelah ujian selesai</li>
+      </ul>
+    </div>
+    <p class="login-side-foot">SimAkademik · Portal Simulator &amp; Ujian</p>
+  </aside>
+
+  <div class="login-main">
+    <form id="login-form" class="login-card" autocomplete="off">
+      <h2>Masuk ke portal</h2>
+      <p class="login-sub">Gunakan akun yang diberikan pengelola.</p>
+      <label class="field">
+        <span>Nama pengguna</span>
+        <input type="text" id="login-user" required placeholder="mis. admin">
+      </label>
+      <label class="field">
+        <span>Kata sandi</span>
+        <input type="password" id="login-pass" required placeholder="Kata sandi akun">
+      </label>
+      <p id="login-error" class="form-error" hidden></p>
+      <button type="submit" class="btn btn-primary btn-block" id="login-btn">Masuk</button>
+      <p class="login-note">Belum punya akun? Hubungi pengelola portal untuk pendaftaran.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ APP SHELL ============ -->
+<div id="app" class="app" hidden>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">SA</span>
+      <span class="brand-name">SimAkademik</span>
+    </div>
+    <nav class="nav">
+      <button class="nav-item" data-nav="dashboard">Dashboard</button>
+      <p class="nav-label">Simulator</p>
+      <button class="nav-item" data-nav="sim-rak">Rak Server</button>
+      <button class="nav-item" data-nav="sim-net">Jaringan</button>
+      <p class="nav-label">Akademik</p>
+      <button class="nav-item" data-nav="akademik">Ujian &amp; Latihan</button>
+      <button class="nav-item" data-nav="praktik">Praktik Simulator</button>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="user-chip">
+        <span class="user-avatar" id="user-avatar">A</span>
+        <span class="user-name" id="user-name">admin</span>
+      </div>
+      <button id="btn-logout" class="btn btn-ghost btn-small">Keluar</button>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- Dashboard -->
+    <section id="view-dashboard" class="view">
+      <header class="page-head">
+        <h2>Dashboard</h2>
+        <p>Pilih modul yang ingin dibuka. Simulator berjalan di area penuh; modul akademik berisi latihan dan ujian dari bank soal.</p>
+      </header>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag">Simulator</p>
+          <h3>Simulator Rak Server</h3>
+          <p>Latihan merakit dan menata perangkat pada rak server: unit, daya, dan penempatan perangkat dalam tampilan tiga dimensi.</p>
+          <button class="btn btn-primary" data-open="sim-rak">Buka simulator</button>
+        </article>
+        <article class="card">
+          <p class="card-tag">Simulator</p>
+          <h3>Simulator Jaringan</h3>
+          <p>Latihan membangun dan menguji topologi jaringan: pengalamatan IP, perutean, dan konfigurasi perangkat jaringan.</p>
+          <button class="btn btn-primary" data-open="sim-net">Buka simulator</button>
+        </article>
+        <article class="card">
+          <p class="card-tag">Akademik</p>
+          <h3>Ujian &amp; Latihan</h3>
+          <p>Mode latihan dengan pembahasan di setiap soal, dan mode ujian dua komponen — teori 60 menit dan praktik di simulator — dengan ambang kelulusan 75.</p>
+          <button class="btn btn-primary" data-open="akademik">Buka modul akademik</button>
+        </article>
+        <article class="card">
+          <p class="card-tag">Akademik</p>
+          <h3>Praktik Simulator</h3>
+          <p>Tugas praktik langsung di dalam simulator rak server dan jaringan, lengkap dengan skenario, tujuan, dan daftar periksa langkah kerja.</p>
+          <button class="btn btn-primary" data-open="praktik">Buka modul praktik</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Simulator Rak -->
+    <section id="view-sim-rak" class="view view-frame" hidden>
+      <header class="frame-bar">
+        <div>
+          <h2>Simulator Rak Server</h2>
+          <p>rak.digitalinwith.ai.id</p>
+        </div>
+        <div class="frame-actions">
+          <a class="btn btn-ghost" href="https://rak.digitalinwith.ai.id" target="_blank" rel="noopener">Buka di tab baru</a>
+          <button class="btn btn-primary" data-open="dashboard">Kembali ke dashboard</button>
+        </div>
+      </header>
+      <iframe id="frame-rak" title="Simulator Rak Server" loading="lazy"></iframe>
+    </section>
+
+    <!-- Simulator Jaringan -->
+    <section id="view-sim-net" class="view view-frame" hidden>
+      <header class="frame-bar">
+        <div>
+          <h2>Simulator Jaringan</h2>
+          <p>netsim.digitalinwith.ai.id</p>
+        </div>
+        <div class="frame-actions">
+          <a class="btn btn-ghost" href="https://netsim.digitalinwith.ai.id" target="_blank" rel="noopener">Buka di tab baru</a>
+          <button class="btn btn-primary" data-open="dashboard">Kembali ke dashboard</button>
+        </div>
+      </header>
+      <iframe id="frame-net" title="Simulator Jaringan" loading="lazy"></iframe>
+    </section>
+
+    <!-- Akademik: pilih mode -->
+    <section id="view-akademik" class="view" hidden>
+      <header class="page-head">
+        <h2>Akademik — Ujian &amp; Latihan</h2>
+        <p id="bank-info">Memuat bank soal…</p>
+      </header>
+      <div class="cards cards-2">
+        <article class="card">
+          <p class="card-tag">Mode Latihan</p>
+          <h3>Latihan dengan pembahasan</h3>
+          <p>Kerjakan soal satu per satu tanpa batas waktu. Setiap jawaban langsung dinilai dan disertai pembahasan, cocok untuk belajar sebelum ujian.</p>
+          <button class="btn btn-primary" id="btn-start-latihan">Mulai latihan</button>
+        </article>
+        <article class="card">
+          <p class="card-tag">Mode Ujian</p>
+          <h3>Ujian teori + praktik</h3>
+          <p>Komponen teori: 40 soal acak, waktu 60 menit, dengan navigasi nomor soal dan tanda ragu-ragu. Dilanjutkan komponen praktik: dua tugas di simulator (satu rak server, satu jaringan) yang dinilai dari daftar periksa. Nilai akhir = 60% teori + 40% praktik; lulus bila ≥ 75.</p>
+          <button class="btn btn-primary" id="btn-start-ujian">Mulai ujian</button>
+        </article>
+        <article class="card">
+          <p class="card-tag">Latihan Praktik</p>
+          <h3>Praktik bebas di simulator</h3>
+          <p>Kerjakan tugas praktik dari bank tugas tanpa skor resmi. Centang daftar periksa sambil bekerja di simulator dan pantau progresmu — bekal sebelum menghadapi komponen praktik pada ujian.</p>
+          <button class="btn btn-primary" data-open="praktik">Buka modul praktik</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Praktik: daftar tugas -->
+    <section id="view-praktik" class="view" hidden>
+      <header class="page-head">
+        <h2>Praktik Simulator</h2>
+        <p id="praktik-info">Memuat bank tugas praktik…</p>
+      </header>
+      <div id="praktik-list" class="cards cards-2"></div>
+    </section>
+
+    <!-- Praktik: ruang kerja (panel tugas + simulator) -->
+    <section id="view-praktik-run" class="view view-frame" hidden>
+      <div class="prak-layout">
+        <aside id="prak-panel" class="prak-panel">
+          <div class="prak-panel-head">
+            <div>
+              <p class="card-tag" id="prak-sim-label">Praktik</p>
+              <h3 id="prak-judul">Judul tugas</h3>
+            </div>
+            <button class="btn btn-ghost btn-small" id="btn-prak-collapse">Ciutkan panel</button>
+          </div>
+          <div class="prak-meta">
+            <span id="prak-tingkat"></span>
+            <span id="prak-timer" class="prak-timer">00:00</span>
+          </div>
+          <h4>Skenario</h4>
+          <p id="prak-skenario"></p>
+          <h4>Tujuan</h4>
+          <p id="prak-tujuan"></p>
+          <h4>Daftar periksa</h4>
+          <div class="progress"><div id="prak-progress-bar"></div></div>
+          <p id="prak-progress-text">0 dari 0 langkah (0%)</p>
+          <div id="prak-checklist" class="checklist"></div>
+          <h4>Kriteria penilaian</h4>
+          <p id="prak-kriteria"></p>
+          <label class="honest" id="prak-ujian-box" hidden>
+            <input type="checkbox" id="prak-honest">
+            <span>Saya menyatakan langkah-langkah yang saya centang benar-benar sudah saya kerjakan di simulator.</span>
+          </label>
+          <div class="prak-actions">
+            <button class="btn btn-ghost" id="btn-prak-batal">Kembali</button>
+            <button class="btn btn-accent" id="btn-prak-selesai">Selesai praktik</button>
+          </div>
+        </aside>
+        <div class="prak-frame-wrap">
+          <button class="btn btn-primary prak-expand" id="btn-prak-expand" hidden>Tampilkan panel tugas</button>
+          <iframe id="frame-praktik" title="Simulator untuk praktik" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ujian: transisi teori ke praktik -->
+    <section id="view-ujian-transisi" class="view" hidden>
+      <header class="page-head">
+        <h2>Ujian — Komponen Teori Selesai</h2>
+        <p>Satu komponen lagi: praktik langsung di simulator.</p>
+      </header>
+      <div class="hasil-score">
+        <div class="score-num" id="transisi-nilai-teori">0</div>
+        <div class="score-meta">
+          <p class="score-status">Nilai teori sementara</p>
+          <p id="transisi-detail"></p>
+          <p>Berikutnya kamu mengerjakan dua tugas praktik: satu di Simulator Rak Server dan satu di Simulator Jaringan. Skor praktik diambil dari daftar periksa yang kamu centang selesai pada tiap tugas. Nilai akhir = 60% teori + 40% praktik.</p>
+          <button class="btn btn-primary" id="btn-lanjut-praktik">Mulai bagian praktik</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Akademik: sesi soal (latihan & ujian) -->
+    <section id="view-sesi" class="view" hidden>
+      <header class="sesi-bar">
+        <div>
+          <h2 id="sesi-title">Latihan</h2>
+          <p id="sesi-progress">Soal 1 dari 5</p>
+        </div>
+        <div id="sesi-timer" class="timer" hidden>60:00</div>
+      </header>
+
+      <div class="sesi-layout">
+        <div class="soal-box">
+          <p class="soal-kategori" id="soal-kategori"></p>
+          <p class="soal-teks" id="soal-teks"></p>
+          <div id="soal-pilihan" class="pilihan"></div>
+          <div id="soal-feedback" class="feedback" hidden></div>
+          <div class="soal-nav">
+            <button class="btn btn-ghost" id="btn-prev">Sebelumnya</button>
+            <button class="btn btn-ghost" id="btn-ragu" hidden>Tandai ragu-ragu</button>
+            <button class="btn btn-primary" id="btn-next">Berikutnya</button>
+            <button class="btn btn-accent" id="btn-submit" hidden>Serahkan ujian</button>
+          </div>
+        </div>
+        <aside class="nomor-box" id="nomor-box" hidden>
+          <h4>Nomor soal</h4>
+          <div id="nomor-grid" class="nomor-grid"></div>
+          <div class="nomor-legend">
+            <span><i class="dot dot-answered"></i> Terjawab</span>
+            <span><i class="dot dot-ragu"></i> Ragu-ragu</span>
+            <span><i class="dot dot-current"></i> Sedang dibuka</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Akademik: hasil -->
+    <section id="view-hasil" class="view" hidden>
+      <header class="page-head">
+        <h2>Hasil ujian</h2>
+        <p id="hasil-ringkasan"></p>
+      </header>
+      <div class="hasil-score">
+        <div class="score-num" id="hasil-nilai">0</div>
+        <div class="score-meta">
+          <p id="hasil-status" class="score-status"></p>
+          <p id="hasil-detail"></p>
+          <button class="btn btn-primary" data-open="akademik">Kembali ke modul akademik</button>
+        </div>
+      </div>
+      <div id="hasil-breakdown" class="breakdown" hidden>
+        <div class="breakdown-row"><span>Nilai teori <em>(bobot 60%)</em></span><strong id="bd-teori">0</strong></div>
+        <div class="breakdown-row"><span>Nilai praktik <em>(bobot 40%)</em></span><strong id="bd-praktik">0</strong></div>
+        <div class="breakdown-row breakdown-total"><span>Nilai akhir</span><strong id="bd-akhir">0</strong></div>
+        <p class="breakdown-note">Skor praktik berdasarkan checklist penyelesaian tugas yang dicentang peserta saat praktik di simulator.</p>
+      </div>
+      <h3 class="review-title">Kunci jawaban &amp; pembahasan</h3>
+      <div id="hasil-review" class="review-list"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="auth-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

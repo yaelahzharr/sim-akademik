@@ -1,0 +1,842 @@
+[
+ {
+  "id": 1,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Lapisan OSI yang bertanggung jawab atas pengalamatan logis (IP address) dan penentuan rute (routing) adalah...",
+  "pilihan": [
+   "A. Physical Layer",
+   "B. Data Link Layer",
+   "C. Network Layer",
+   "D. Transport Layer"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Network Layer (lapisan 3) menangani pengalamatan logis seperti IP address serta routing paket antarjaringan.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 2,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Perangkat hub bekerja pada lapisan OSI ke...",
+  "pilihan": [
+   "A. Lapisan 1 (Physical)",
+   "B. Lapisan 2 (Data Link)",
+   "C. Lapisan 3 (Network)",
+   "D. Lapisan 4 (Transport)"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Hub hanya meneruskan sinyal/bit tanpa membaca alamat, sehingga bekerja pada Physical Layer (lapisan 1).",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 3,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Protokol TCP dan UDP bekerja pada lapisan...",
+  "pilihan": [
+   "A. Network Layer",
+   "B. Transport Layer",
+   "C. Application Layer",
+   "D. Data Link Layer"
+  ],
+  "jawaban": 1,
+  "pembahasan": "TCP dan UDP adalah protokol Transport Layer (lapisan 4) yang mengatur pengiriman data antarproses/aplikasi.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 4,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Fungsi utama Presentation Layer pada model OSI adalah...",
+  "pilihan": [
+   "A. Menentukan rute pengiriman paket",
+   "B. Melakukan enkripsi, kompresi, dan translasi format data",
+   "C. Mengatur pengalamatan MAC address",
+   "D. Membagi data menjadi segmen"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Presentation Layer (lapisan 6) mengurus representasi data, termasuk enkripsi, kompresi, dan konversi format seperti ASCII atau JPEG.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 5,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Satuan data (PDU) pada Transport Layer disebut...",
+  "pilihan": [
+   "A. Bit",
+   "B. Frame",
+   "C. Packet",
+   "D. Segment"
+  ],
+  "jawaban": 3,
+  "pembahasan": "PDU tiap lapisan: Transport = segment, Network = packet, Data Link = frame, Physical = bit.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 6,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Pada model TCP/IP, lapisan yang menggabungkan fungsi Application, Presentation, dan Session dari model OSI adalah...",
+  "pilihan": [
+   "A. Transport",
+   "B. Internet",
+   "C. Application",
+   "D. Network Access"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Model TCP/IP menyederhanakan tujuh lapisan OSI; tiga lapisan teratas OSI dilebur menjadi satu lapisan Application pada TCP/IP.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 7,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Urutan enkapsulasi data yang benar dari lapisan atas ke bawah adalah...",
+  "pilihan": [
+   "A. Data - Packet - Segment - Frame - Bit",
+   "B. Data - Segment - Packet - Frame - Bit",
+   "C. Data - Frame - Packet - Segment - Bit",
+   "D. Bit - Frame - Packet - Segment - Data"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Data dari aplikasi dibungkus menjadi segment (Transport), lalu packet (Network), frame (Data Link), dan terakhir bit (Physical).",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 8,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Pengalamatan MAC address dan proses switching frame terjadi pada lapisan...",
+  "pilihan": [
+   "A. Physical Layer",
+   "B. Data Link Layer",
+   "C. Network Layer",
+   "D. Transport Layer"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Data Link Layer (lapisan 2) menggunakan MAC address, dan switch bekerja pada lapisan ini dengan membaca tabel MAC.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 9,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Fungsi utama Physical Layer adalah...",
+  "pilihan": [
+   "A. Mengirimkan bit mentah melalui media transmisi fisik",
+   "B. Menentukan rute terbaik ke jaringan tujuan",
+   "C. Menjamin pengiriman data sampai tanpa kesalahan",
+   "D. Menerjemahkan nama domain menjadi alamat IP"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Physical Layer (lapisan 1) hanya mengurusi transmisi bit melalui media seperti kabel UTP atau serat optik, termasuk spesifikasi konektor dan sinyal.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 10,
+  "kategori": "Jaringan Dasar & OSI/TCP-IP",
+  "soal": "Protokol pada Transport Layer yang bersifat connectionless dan tidak menjamin data sampai adalah...",
+  "pilihan": [
+   "A. TCP",
+   "B. IP",
+   "C. UDP",
+   "D. HTTP"
+  ],
+  "jawaban": 2,
+  "pembahasan": "UDP bersifat connectionless tanpa acknowledgment, cocok untuk streaming dan DNS yang mengutamakan kecepatan. TCP sebaliknya connection-oriented dan andal.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 11,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Subnet mask untuk prefix /26 adalah...",
+  "pilihan": [
+   "A. 255.255.255.224",
+   "B. 255.255.255.192",
+   "C. 255.255.255.240",
+   "D. 255.255.255.128"
+  ],
+  "jawaban": 1,
+  "pembahasan": "/26 berarti 26 bit network; oktet terakhir 11000000 = 192, sehingga mask-nya 255.255.255.192.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 12,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Jumlah alamat host yang dapat digunakan pada subnet /27 adalah...",
+  "pilihan": [
+   "A. 32 host",
+   "B. 14 host",
+   "C. 30 host",
+   "D. 62 host"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Bit host /27 adalah 32-27 = 5 bit, sehingga 2^5 - 2 = 30 host valid (dikurangi alamat network dan broadcast).",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 13,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Alamat network dari host 192.168.1.70/26 adalah...",
+  "pilihan": [
+   "A. 192.168.1.0",
+   "B. 192.168.1.32",
+   "C. 192.168.1.96",
+   "D. 192.168.1.64"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Blok /26 berukuran 64 (0, 64, 128, 192). Alamat 70 berada pada blok yang dimulai 64, jadi network-nya 192.168.1.64.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 14,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Alamat broadcast dari host 10.10.10.35/28 adalah...",
+  "pilihan": [
+   "A. 10.10.10.47",
+   "B. 10.10.10.48",
+   "C. 10.10.10.63",
+   "D. 10.10.10.31"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Blok /28 berukuran 16; 35 berada pada blok 32-47, sehingga network 10.10.10.32 dan broadcast 10.10.10.47.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 15,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Jaringan 172.16.0.0/16 dipecah menggunakan prefix /20. Jumlah subnet yang terbentuk adalah...",
+  "pilihan": [
+   "A. 8 subnet",
+   "B. 16 subnet",
+   "C. 4 subnet",
+   "D. 32 subnet"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Bit yang dipinjam = 20 - 16 = 4 bit, sehingga jumlah subnet = 2^4 = 16 subnet.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 16,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Sebuah ruangan membutuhkan sedikitnya 50 alamat host dalam satu subnet. Prefix paling hemat yang memenuhi kebutuhan tersebut adalah...",
+  "pilihan": [
+   "A. /27",
+   "B. /25",
+   "C. /26",
+   "D. /28"
+  ],
+  "jawaban": 2,
+  "pembahasan": "/27 hanya menyediakan 30 host (kurang), sedangkan /26 menyediakan 2^6 - 2 = 62 host, cukup untuk 50 host dan paling hemat.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 17,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Alamat broadcast dari host 192.168.10.130/26 adalah...",
+  "pilihan": [
+   "A. 192.168.10.191",
+   "B. 192.168.10.190",
+   "C. 192.168.10.255",
+   "D. 192.168.10.192"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Blok /26 berukuran 64; 130 berada pada blok 128-191, sehingga network 192.168.10.128 dan broadcast 192.168.10.191.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 18,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Alamat IP 172.16.5.10 termasuk kelas dan subnet mask default...",
+  "pilihan": [
+   "A. Kelas A, /8",
+   "B. Kelas B, /16",
+   "C. Kelas C, /24",
+   "D. Kelas D, tanpa mask default"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Rentang oktet pertama 128-191 adalah kelas B dengan subnet mask default 255.255.0.0 atau /16.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 19,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Jaringan 192.168.5.0/24 harus dibagi menjadi beberapa subnet yang masing-masing menampung minimal 25 host. Prefix dan jumlah subnet yang tepat adalah...",
+  "pilihan": [
+   "A. /27, terbentuk 8 subnet",
+   "B. /26, terbentuk 4 subnet",
+   "C. /28, terbentuk 16 subnet",
+   "D. /27, terbentuk 4 subnet"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Kebutuhan 25 host memerlukan 5 bit host (/27, kapasitas 30 host). Bit subnet = 27 - 24 = 3 bit, sehingga terbentuk 2^3 = 8 subnet.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 20,
+  "kategori": "IP Addressing & Subnetting",
+  "soal": "Alamat network dari host 10.20.30.40/22 adalah...",
+  "pilihan": [
+   "A. 10.20.30.0",
+   "B. 10.20.28.0",
+   "C. 10.20.24.0",
+   "D. 10.20.0.0"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Blok /22 pada oktet ketiga berukuran 4 (0, 4, 8, ..., 28, 32). Nilai 30 jatuh pada blok 28, sehingga network-nya 10.20.28.0 dengan broadcast 10.20.31.255.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 21,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Switch meneruskan frame ke port tujuan berdasarkan...",
+  "pilihan": [
+   "A. IP address tujuan",
+   "B. MAC address tujuan",
+   "C. Nomor port TCP",
+   "D. Nama host tujuan"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Switch membaca MAC address tujuan pada frame dan mencocokkannya dengan tabel MAC (CAM table) untuk menentukan port keluaran.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 22,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Perangkat yang berfungsi menghubungkan dua jaringan berbeda dan melakukan routing adalah...",
+  "pilihan": [
+   "A. Hub",
+   "B. Switch",
+   "C. Router",
+   "D. Repeater"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Router bekerja di lapisan 3 dan menghubungkan jaringan-jaringan berbeda dengan meneruskan paket berdasarkan tabel routing.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 23,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Dalam rak server, satuan 1U setara dengan tinggi...",
+  "pilihan": [
+   "A. 2,54 cm",
+   "B. 3,50 cm",
+   "C. 5,08 cm",
+   "D. 4,45 cm"
+  ],
+  "jawaban": 3,
+  "pembahasan": "1U (rack unit) = 1,75 inci = 4,45 cm. Rak standar umumnya berkapasitas 42U.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 24,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Fungsi utama UPS pada ruang server adalah...",
+  "pilihan": [
+   "A. Menyediakan daya cadangan sementara saat listrik padam",
+   "B. Mendinginkan suhu ruang server",
+   "C. Membagi bandwidth internet ke server",
+   "D. Menyimpan data cadangan server"
+  ],
+  "jawaban": 0,
+  "pembahasan": "UPS (Uninterruptible Power Supply) memberi daya cadangan dari baterai agar server tidak mati mendadak saat listrik padam dan sempat dimatikan dengan aman.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 25,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Kabel UTP kategori minimum yang mendukung kecepatan 10 Gbps pada jarak hingga 55 meter adalah...",
+  "pilihan": [
+   "A. Cat5",
+   "B. Cat6",
+   "C. Cat3",
+   "D. Cat5e"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Cat6 mendukung 10GBASE-T hingga 55 meter, sedangkan Cat5e hanya sampai 1 Gbps dan Cat6a mendukung 10 Gbps hingga 100 meter.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 26,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Konektor yang digunakan pada kabel UTP untuk jaringan Ethernet adalah...",
+  "pilihan": [
+   "A. BNC",
+   "B. RJ11",
+   "C. RJ45",
+   "D. LC"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Kabel UTP Ethernet menggunakan konektor RJ45 (8 pin); RJ11 untuk telepon, BNC untuk koaksial, dan LC untuk serat optik.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 27,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Pada router MikroTik, fitur yang digunakan untuk membatasi dan membagi bandwidth pengguna adalah...",
+  "pilihan": [
+   "A. Firewall Filter",
+   "B. Simple Queue / Queue Tree",
+   "C. NAT Masquerade",
+   "D. Static Routing"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Manajemen bandwidth di MikroTik dilakukan dengan Queue, baik Simple Queue maupun Queue Tree yang berbasis mangle.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 28,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Fungsi patch panel dalam instalasi jaringan di rak adalah...",
+  "pilihan": [
+   "A. Menyimpan data pengguna jaringan",
+   "B. Menyalurkan daya listrik ke server",
+   "C. Menguatkan sinyal yang lemah",
+   "D. Menjadi titik terminasi dan manajemen kabel UTP agar rapi dan mudah ditelusuri"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Patch panel adalah titik akhir (terminasi) kabel horizontal dari tiap ruangan; dari sini teknisi menghubungkan ke switch memakai patch cord pendek.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 29,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Sebuah rak 42U diisi 10 server berukuran 2U dan 8 perangkat berukuran 1U. Sisa ruang rak yang tersedia adalah...",
+  "pilihan": [
+   "A. 12U",
+   "B. 14U",
+   "C. 16U",
+   "D. 10U"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Ruang terpakai = (10 x 2U) + (8 x 1U) = 28U, sehingga sisa ruang = 42U - 28U = 14U.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 30,
+  "kategori": "Perangkat Jaringan & Server",
+  "soal": "Konsep hot aisle/cold aisle pada data center berkaitan dengan...",
+  "pilihan": [
+   "A. Penempatan server berdasarkan merek",
+   "B. Sistem cadangan daya dua jalur",
+   "C. Pengaturan lorong udara dingin dan panas untuk efisiensi pendinginan",
+   "D. Penggunaan rak tertutup berkaca"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Hot aisle/cold aisle menata barisan rak saling berhadapan agar udara dingin dari AC dan udara panas buangan tidak bercampur, sehingga pendinginan lebih efisien.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 31,
+  "kategori": "Layanan & Protokol",
+  "soal": "Layanan DNS bekerja pada port...",
+  "pilihan": [
+   "A. 443",
+   "B. 25",
+   "C. 53",
+   "D. 110"
+  ],
+  "jawaban": 2,
+  "pembahasan": "DNS menggunakan port 53 (UDP untuk query biasa dan TCP untuk zone transfer/respons besar).",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 32,
+  "kategori": "Layanan & Protokol",
+  "soal": "Fungsi utama layanan DHCP adalah...",
+  "pilihan": [
+   "A. Menerjemahkan nama domain menjadi IP address",
+   "B. Mengirim dan menerima email",
+   "C. Mengamankan koneksi WiFi",
+   "D. Memberikan konfigurasi IP address secara otomatis kepada klien"
+  ],
+  "jawaban": 3,
+  "pembahasan": "DHCP memberikan IP address, subnet mask, gateway, dan DNS secara otomatis sehingga administrator tidak perlu mengonfigurasi tiap klien secara manual.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 33,
+  "kategori": "Layanan & Protokol",
+  "soal": "Protokol HTTPS menggunakan port default...",
+  "pilihan": [
+   "A. 80",
+   "B. 21",
+   "C. 443",
+   "D. 22"
+  ],
+  "jawaban": 2,
+  "pembahasan": "HTTP memakai port 80, sedangkan HTTPS (HTTP terenkripsi TLS) memakai port 443.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 34,
+  "kategori": "Layanan & Protokol",
+  "soal": "Fungsi NAT (Network Address Translation) adalah...",
+  "pilihan": [
+   "A. Menerjemahkan IP privat menjadi IP publik agar klien dapat mengakses internet",
+   "B. Mengenkripsi data yang dikirim melalui jaringan",
+   "C. Memberikan IP address otomatis kepada klien",
+   "D. Memetakan nama domain ke IP address"
+  ],
+  "jawaban": 0,
+  "pembahasan": "NAT memungkinkan banyak klien ber-IP privat berbagi satu/beberapa IP publik; pada MikroTik bentuk umumnya adalah masquerade (source NAT).",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 35,
+  "kategori": "Layanan & Protokol",
+  "soal": "Teknologi VLAN pada switch berfungsi untuk...",
+  "pilihan": [
+   "A. Mempercepat kinerja prosesor switch",
+   "B. Menghubungkan switch langsung ke internet",
+   "C. Menambah jumlah port fisik pada switch",
+   "D. Membagi satu switch fisik menjadi beberapa jaringan logis yang terpisah"
+  ],
+  "jawaban": 3,
+  "pembahasan": "VLAN mensegmentasi jaringan secara logis; perangkat pada VLAN berbeda tidak dapat berkomunikasi langsung tanpa routing (layer 3).",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 36,
+  "kategori": "Layanan & Protokol",
+  "soal": "Urutan proses pemberian IP oleh DHCP (DORA) yang benar adalah...",
+  "pilihan": [
+   "A. Discover - Offer - Request - Acknowledge",
+   "B. Offer - Discover - Acknowledge - Request",
+   "C. Request - Discover - Offer - Acknowledge",
+   "D. Discover - Request - Offer - Acknowledge"
+  ],
+  "jawaban": 0,
+  "pembahasan": "DORA: klien menyiarkan Discover, server membalas Offer, klien memilih lewat Request, dan server mengesahkan dengan Acknowledge.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 37,
+  "kategori": "Layanan & Protokol",
+  "soal": "Port yang digunakan FTP untuk koneksi kontrol (perintah) adalah...",
+  "pilihan": [
+   "A. 23",
+   "B. 69",
+   "C. 21",
+   "D. 25"
+  ],
+  "jawaban": 2,
+  "pembahasan": "FTP memakai port 21 untuk kontrol dan port 20 (mode aktif) untuk transfer data. Port 23 adalah Telnet dan 69 adalah TFTP.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 38,
+  "kategori": "Layanan & Protokol",
+  "soal": "Berikut ini yang merupakan protokol routing dinamis adalah...",
+  "pilihan": [
+   "A. HTTP",
+   "B. OSPF",
+   "C. DHCP",
+   "D. SNMP"
+  ],
+  "jawaban": 1,
+  "pembahasan": "OSPF adalah protokol routing dinamis (link-state) yang bertukar informasi rute antarrouter; contoh lain adalah RIP dan EIGRP.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 39,
+  "kategori": "Layanan & Protokol",
+  "soal": "Record DNS yang memetakan nama domain ke alamat IPv6 adalah...",
+  "pilihan": [
+   "A. A",
+   "B. MX",
+   "C. AAAA",
+   "D. CNAME"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Record A memetakan ke IPv4, AAAA ke IPv6, MX untuk mail server, dan CNAME untuk alias nama lain.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 40,
+  "kategori": "Layanan & Protokol",
+  "soal": "Port trunk pada switch adalah port yang...",
+  "pilihan": [
+   "A. Hanya boleh dilewati satu VLAN saja",
+   "B. Menghubungkan switch ke server secara khusus",
+   "C. Selalu dalam keadaan shutdown",
+   "D. Membawa trafik banyak VLAN sekaligus dengan penandaan (tagging) 802.1Q"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Port trunk mengangkut trafik dari banyak VLAN dalam satu link antarswitch dengan tag 802.1Q, berbeda dari access port yang hanya membawa satu VLAN.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 41,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Fungsi utama firewall dalam keamanan jaringan adalah...",
+  "pilihan": [
+   "A. Menyimpan log aktivitas pengguna",
+   "B. Memberikan IP address kepada klien",
+   "C. Menguatkan sinyal jaringan yang lemah",
+   "D. Menyaring lalu lintas jaringan berdasarkan aturan keamanan yang ditetapkan"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Firewall mengizinkan atau memblokir trafik berdasarkan aturan (alamat, port, protokol) sehingga menjadi gerbang pengaman antarjaringan.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 42,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Serangan yang membanjiri server dengan trafik dari banyak sumber hingga layanan tidak dapat diakses disebut...",
+  "pilihan": [
+   "A. Serangan DDoS (Distributed Denial of Service)",
+   "B. Phishing",
+   "C. Pencurian kata sandi dengan keylogger",
+   "D. Penyadapan kabel jaringan"
+  ],
+  "jawaban": 0,
+  "pembahasan": "DDoS membanjiri target dari banyak sumber sekaligus sehingga sumber daya server habis dan layanan lumpuh bagi pengguna sah.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 43,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Standar keamanan WiFi yang paling kuat dan terbaru di antara pilihan berikut adalah...",
+  "pilihan": [
+   "A. WEP",
+   "B. WPA",
+   "C. WPA2",
+   "D. WPA3"
+  ],
+  "jawaban": 3,
+  "pembahasan": "WPA3 adalah standar keamanan WiFi terbaru dengan enkripsi lebih kuat (SAE) dibanding WPA2, sedangkan WEP sudah lama dinyatakan tidak aman.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 44,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Phishing adalah upaya kejahatan berupa...",
+  "pilihan": [
+   "A. Penipuan melalui pesan atau situs palsu untuk mencuri data kredensial korban",
+   "B. Membanjiri server dengan paket data",
+   "C. Menebak kata sandi secara berulang (brute force)",
+   "D. Merusak perangkat jaringan secara fisik"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Phishing menipu korban agar menyerahkan username, kata sandi, atau data finansial melalui email/pesan/situs yang menyerupai layanan resmi.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 45,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Fungsi utama VPN (Virtual Private Network) adalah...",
+  "pilihan": [
+   "A. Memberikan IP address otomatis",
+   "B. Memblokir iklan pada browser",
+   "C. Mempercepat kecepatan internet",
+   "D. Membuat terowongan (tunnel) terenkripsi melalui jaringan publik"
+  ],
+  "jawaban": 3,
+  "pembahasan": "VPN mengenkripsi trafik di dalam tunnel sehingga data aman melewati jaringan publik dan pengguna seolah berada di jaringan privat tujuan.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 46,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Prinsip least privilege dalam pengelolaan akses berarti...",
+  "pilihan": [
+   "A. Semua pengguna diberi hak administrator agar pekerjaan cepat",
+   "B. Kata sandi tidak perlu diganti secara berkala",
+   "C. Akses jaringan dibuka untuk semua perangkat",
+   "D. Setiap pengguna hanya diberi hak akses seminimal mungkin sesuai kebutuhan tugasnya"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Least privilege membatasi hak akses pada kebutuhan minimum sehingga dampak kebocoran atau penyalahgunaan akun menjadi kecil.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 47,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Seorang penyerang menyusup di tengah jalur komunikasi dua pihak, menyadap bahkan dapat mengubah data yang dikirim tanpa disadari kedua pihak. Serangan ini disebut...",
+  "pilihan": [
+   "A. Man-in-the-Middle (MITM)",
+   "B. Denial of Service",
+   "C. Brute force",
+   "D. Port scanning"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Pada MITM penyerang berada di antara korban dan server (misalnya lewat ARP spoofing) sehingga dapat menyadap atau memodifikasi komunikasi.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 48,
+  "kategori": "Keamanan Jaringan",
+  "soal": "Access Control List (ACL) pada router/firewall digunakan untuk...",
+  "pilihan": [
+   "A. Menentukan rute terbaik ke jaringan tujuan",
+   "B. Memberikan IP address secara otomatis",
+   "C. Mengubah IP privat menjadi IP publik",
+   "D. Mengizinkan atau menolak trafik berdasarkan alamat IP dan port tertentu"
+  ],
+  "jawaban": 3,
+  "pembahasan": "ACL adalah daftar aturan permit/deny berdasarkan alamat sumber/tujuan, protokol, dan port; berbeda dari routing, DHCP, dan NAT.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 49,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Sebuah PC menampilkan alamat IP 169.254.10.5 dan tidak dapat mengakses jaringan. Penyebab paling mungkin adalah...",
+  "pilihan": [
+   "A. PC gagal memperoleh alamat dari server DHCP sehingga memakai alamat APIPA",
+   "B. Kabel jaringan yang dipakai adalah kabel fiber optik",
+   "C. Server DNS sedang sibuk",
+   "D. Alamat IP tersebut adalah IP publik dari ISP"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Rentang 169.254.x.x adalah APIPA, alamat otomatis yang dipakai Windows ketika DHCP tidak merespons; periksa layanan DHCP dan koneksi fisik ke jaringan.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 50,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Pengguna dapat melakukan ping ke 8.8.8.8 dengan sukses, tetapi tidak dapat membuka situs menggunakan nama domain. Komponen yang bermasalah kemungkinan besar adalah...",
+  "pilihan": [
+   "A. Kabel jaringan",
+   "B. Kartu jaringan (NIC)",
+   "C. Default gateway",
+   "D. Layanan/resolusi DNS"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Koneksi IP terbukti jalan (ping berhasil), tetapi penerjemahan nama domain gagal, sehingga masalahnya ada pada pengaturan atau server DNS.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 51,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Seluruh komputer di satu ruang lab tidak dapat mengakses internet, sedangkan ruangan lain normal. Pemeriksaan pertama yang paling tepat adalah...",
+  "pilihan": [
+   "A. Switch atau kabel uplink yang menghubungkan ruang lab tersebut",
+   "B. Menginstal ulang sistem operasi semua komputer",
+   "C. Menghubungi ISP untuk ganti paket internet",
+   "D. Mengganti monitor setiap komputer"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Gangguan menyeluruh pada satu segmen/ruangan menandakan titik gagal bersama, yaitu switch ruangan atau kabel uplink-nya, bukan tiap komputer.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 52,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Untuk menghubungkan dua komputer secara langsung tanpa switch (perangkat sejenis), jenis kabel UTP yang digunakan menurut standar pengkabelan klasik adalah...",
+  "pilihan": [
+   "A. Kabel straight-through",
+   "B. Kabel crossover",
+   "C. Kabel rollover",
+   "D. Kabel koaksial"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Perangkat sejenis (PC ke PC, switch ke switch) memakai kabel crossover yang menyilangkan pasangan transmit/receive; perangkat berbeda memakai straight-through. Perangkat modern umumnya sudah mendukung auto-MDIX.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 53,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Perintah pada Windows untuk menampilkan konfigurasi IP komputer adalah...",
+  "pilihan": [
+   "A. ping",
+   "B. tracert",
+   "C. ipconfig",
+   "D. netstat"
+  ],
+  "jawaban": 2,
+  "pembahasan": "ipconfig menampilkan alamat IP, subnet mask, dan gateway; ipconfig /all juga menampilkan MAC address dan server DNS/DHCP.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 54,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Perintah yang paling dasar untuk menguji konektivitas antara dua perangkat di jaringan adalah...",
+  "pilihan": [
+   "A. ipconfig",
+   "B. route print",
+   "C. nslookup",
+   "D. ping"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Ping mengirim paket ICMP Echo Request dan menunggu Echo Reply untuk memastikan perangkat tujuan dapat dijangkau.",
+  "tingkat": "mudah"
+ },
+ {
+  "id": 55,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Satu komputer tidak terhubung ke jaringan dan lampu indikator pada port switch yang terhubung ke komputer itu mati. Langkah awal yang tepat adalah...",
+  "pilihan": [
+   "A. Memeriksa kabel, konektor, dan port fisik pada komputer maupun switch",
+   "B. Langsung mengganti server utama",
+   "C. Mengubah konfigurasi VLAN seluruh jaringan",
+   "D. Menambah bandwidth internet"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Lampu link mati menandakan masalah lapisan fisik; periksa kabel UTP, konektor RJ45, port switch, dan NIC sebelum menyentuh konfigurasi.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 56,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Tiba-tiba seluruh jaringan lokal menjadi sangat lambat dan lampu semua port switch berkedip serentak tanpa henti. Setelah ditelusuri, ada kabel yang menghubungkan dua port pada switch yang sama. Tindakan yang tepat adalah...",
+  "pilihan": [
+   "A. Menambah satu switch lagi ke jaringan",
+   "B. Mengganti semua kabel dengan fiber optik",
+   "C. Mematikan server DHCP",
+   "D. Mencabut kabel penyebab loop dan mengaktifkan STP (Spanning Tree Protocol)"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Kabel yang membentuk loop menyebabkan broadcast storm karena frame disiarkan berputar tanpa henti; cabut loop-nya dan aktifkan STP untuk mencegahnya berulang.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 57,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Dua komputer di jaringan sering terputus secara bergantian dan muncul peringatan alamat IP ganda. Penyebabnya adalah...",
+  "pilihan": [
+   "A. Subnet mask yang terlalu besar",
+   "B. Server DNS tidak aktif",
+   "C. Konflik alamat IP karena dua perangkat memakai IP yang sama",
+   "D. Kabel jaringan terlalu panjang"
+  ],
+  "jawaban": 2,
+  "pembahasan": "Satu alamat IP hanya boleh dipakai satu perangkat; konflik IP membuat koneksi kedua perangkat tidak stabil. Atur ulang IP statis atau gunakan DHCP dengan reservasi.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 58,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Setelah switch lama diganti switch baru, komputer di VLAN 10 tidak lagi dapat mengakses server di VLAN 20, padahal konfigurasi IP tidak berubah. Penyebab paling mungkin adalah...",
+  "pilihan": [
+   "A. Kabel daya switch kurang panjang",
+   "B. Semua komputer harus diinstal ulang",
+   "C. Alamat MAC server berubah",
+   "D. Port trunk dan konfigurasi routing antar-VLAN belum diterapkan pada switch baru"
+  ],
+  "jawaban": 3,
+  "pembahasan": "Komunikasi antar-VLAN membutuhkan trunk (802.1Q) ke perangkat layer 3 dan konfigurasi inter-VLAN routing; switch baru yang belum dikonfigurasi menyebabkan trafik VLAN tertahan.",
+  "tingkat": "sulit"
+ },
+ {
+  "id": 59,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Sebuah server web internal dapat diakses dari jaringan lokal, tetapi setelah router diganti, server tidak dapat lagi diakses dari internet. Hal yang perlu diperiksa pada router baru adalah...",
+  "pilihan": [
+   "A. Aturan port forwarding/NAT yang mengarah ke server belum dibuat",
+   "B. Nama komputer server terlalu panjang",
+   "C. Warna kabel yang dipakai",
+   "D. Jumlah pengguna WiFi terlalu banyak"
+  ],
+  "jawaban": 0,
+  "pembahasan": "Akses dari internet ke server lokal memerlukan port forwarding (destination NAT) pada router; router baru belum memiliki aturan tersebut sehingga permintaan dari luar tidak diteruskan.",
+  "tingkat": "sedang"
+ },
+ {
+  "id": 60,
+  "kategori": "Troubleshooting & Studi Kasus",
+  "soal": "Hasil perintah tracert dari PC pengguna selalu berhenti (timeout) tepat setelah melewati default gateway menuju internet. Kesimpulan yang paling tepat adalah...",
+  "pilihan": [
+   "A. Kabel PC pengguna rusak total",
+   "B. Gangguan berada pada gateway atau jalur dari gateway menuju ISP",
+   "C. Server DNS pengguna salah konfigurasi",
+   "D. Komputer pengguna terinfeksi virus"
+  ],
+  "jawaban": 1,
+  "pembahasan": "Tracert menunjukkan paket berhasil mencapai gateway tetapi tidak diteruskan lebih jauh, sehingga masalah berada pada gateway itu sendiri atau koneksi gateway ke ISP.",
+  "tingkat": "sulit"
+ }
+]
